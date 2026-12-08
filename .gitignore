@@ -22,5 +22,7 @@
 /project/*
 !/project/final-report.pdf
 !/project/final-report.html
-!/project/appendix.pdf
-!/project/appendix.html
+!/project/supplementary.pdf
+!/project/supplementary.html
+!/project/SKILL.md
+!/project/analysis.R
